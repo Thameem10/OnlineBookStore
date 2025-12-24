@@ -1,0 +1,36 @@
+/vendor
+/node_modules
+
+# Environment files
+.env
+.env.*.local
+
+# Laravel cache & logs
+/storage/*.key
+/storage/logs
+/storage/framework/cache
+/storage/framework/sessions
+/storage/framework/views
+/bootstrap/cache
+
+# IDE / Editor
+.idea
+.vscode
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PHPUnit
+.phpunit.result.cache
+
+# NPM / Yarn
+npm-debug.log*
+yarn-error.log*
+
+# Laravel Mix / Vite
+/public/hot
+/public/build
+/public/mix-manifest.json
